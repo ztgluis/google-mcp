@@ -7,8 +7,9 @@ import { createDoc, copyDoc, formatDoc, exportDoc, listDocTabs, updateHeaderFoot
 import { TOOLS as SHEET_TOOLS } from './tools/sheets.js';
 import { TOOLS as FORMAT_TOOLS } from './tools/sheets-format.js';
 import { TOOLS as STRUCTURE_TOOLS } from './tools/sheets-structure.js';
+import { TOOLS as TEXT_TOOLS } from './tools/text.js';
 
-const ALL_TOOLS = [...SHEET_TOOLS, ...FORMAT_TOOLS, ...STRUCTURE_TOOLS];
+const ALL_TOOLS = [...SHEET_TOOLS, ...FORMAT_TOOLS, ...STRUCTURE_TOOLS, ...TEXT_TOOLS];
 
 // Build a lookup map: tool name → handler function
 const HANDLERS = Object.fromEntries(ALL_TOOLS.map(t => [t.name, t.fn]));
